@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-12-23
+
+### Changed
+- Extended the index from 2026-09 to 2026-11: updated `data/raw/num_hits.csv`,
+  `data/processed/index.csv`, `data/processed/index.xlsx`, and the coverage end
+  dates in `config/sources.csv`. The search query is unchanged.
+- Financial Times: both the matching-article and the total counts are now taken from
+  the Factiva source "Financial Times (Available to Academic Subscribers Only)" for
+  the whole period, in place of "Financial Times". This revises past values: up to
+  2026-09 the standardized series has a correlation of 0.998 with version 2.0.1, and
+  the largest change in a month is 88 points.
+
 ## [2.0.1] - 2026-10-31
 
 ### Changed
